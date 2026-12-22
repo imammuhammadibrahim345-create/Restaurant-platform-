@@ -1,0 +1,13 @@
+diff --git a/root/restaurant-platform b/root/restaurant-platform
+create file mode 100644
+index 0000000..0000000
+--- a/dev/null
++++ b/root/restaurant-platform
+@@ -1,0 +1,7 @@
+ .gitignore
+ README.md
+ __pycache__
+ app.py
+ requirements.txt
+ templates
+ tests
